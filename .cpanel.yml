@@ -1,0 +1,8 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/qzzbjksj/public_html/
+    - /bin/mkdir -p $DEPLOYPATH $DEPLOYPATH/logs $DEPLOYPATH/uploads/aadhar $DEPLOYPATH/uploads/admission_forms $DEPLOYPATH/uploads/father $DEPLOYPATH/uploads/father_photos $DEPLOYPATH/uploads/guardian $DEPLOYPATH/uploads/guardian_photos $DEPLOYPATH/uploads/idcards $DEPLOYPATH/uploads/id_proofs $DEPLOYPATH/uploads/income_receipts $DEPLOYPATH/uploads/notifications $DEPLOYPATH/uploads/payment_proofs $DEPLOYPATH/uploads/pdfs $DEPLOYPATH/uploads/photos $DEPLOYPATH/uploads/receipts $DEPLOYPATH/uploads/signatures $DEPLOYPATH/uploads/staff_docs
+    - /bin/cp -f *.php $DEPLOYPATH
+    - /bin/cp -Rf assets includes $DEPLOYPATH
+    - test -f ${DEPLOYPATH}.htaccess || /bin/cp htaccess ${DEPLOYPATH}.htaccess

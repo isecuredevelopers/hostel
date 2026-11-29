@@ -1,0 +1,25 @@
+# Sensitive local configuration & API keys (use *.example.php templates)
+includes/config.php
+includes/whatsapp_api_config.php
+notify.php
+.env
+.env.*
+
+# Dev, testing, backup, and log files
+scratch/
+node_modules/
+backups/
+logs/
+error_log
+*.log
+*.bak
+*.bak_*
+includes/functions_backup_*.php
+package-lock.json
+
+# Runtime user uploads
+uploads/
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
